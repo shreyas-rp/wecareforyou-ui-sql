@@ -48,7 +48,9 @@ Open <http://localhost:4200>.
    npm start                   # http://localhost:4200
    ```
 
-Full details: [`server-sql/SETUP.md`](server-sql/SETUP.md).
+**Full step-by-step guide (Docker & local, all scripts):**
+[`SETUP_GUIDE.md`](SETUP_GUIDE.md) · backend-specific notes:
+[`server-sql/SETUP.md`](server-sql/SETUP.md).
 
 ---
 
