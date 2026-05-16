@@ -1,0 +1,11 @@
+# Normalize line endings: store LF, check out native on Windows.
+* text=auto eol=lf
+
+# Binary assets
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.pdf  binary
+*.docx binary

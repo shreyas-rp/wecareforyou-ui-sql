@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment / secrets — never commit real .env files
+.env
+**/.env
+!**/.env.example
+
+# Build output
+dist/
+**/dist/
+/client/.angular/
+
+# Logs
+logs/
+**/logs/
+*.log
+
+# Editor / OS / tooling
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.claude/
+*.swp
